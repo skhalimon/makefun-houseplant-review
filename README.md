@@ -19,3 +19,10 @@ Writes `entry.txt` into the given directory (default `/output`).
 ## License
 
 MIT — see `LICENSE`.
+
+The joke treats the plant as an employee filing a formal review.
+Watering twice against eleven apologies sets the neglect ratio.
+The dark corner was chosen for looks, not for the plant.
+A third sunlight request implies the first two were ignored.
+Bureaucratic language makes a small grievance sound official.
+No praise is offered, because the plant has kept receipts.
